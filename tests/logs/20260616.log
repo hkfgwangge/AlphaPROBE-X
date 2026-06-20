@@ -1,0 +1,25 @@
+2026-06-16 16:47:04 - Database - INFO - 所有数据表创建/检查完成
+2026-06-16 16:47:04 - Database - INFO - 数据库初始化完成
+2026-06-16 16:47:04 - Database - INFO - 所有数据表创建/检查完成
+2026-06-16 16:47:04 - Database - INFO - 数据库初始化完成
+2026-06-16 16:47:04 - Database - INFO - 新增因子成功 | ID: 4 | 表达式: rank(open)/rank(volume)...
+2026-06-16 16:47:04 - Database - DEBUG - 查询因子成功 | ID: 4
+2026-06-16 16:47:04 - Database - INFO - 添加辩论记录成功 | 因子ID: 4 | 提议者: Innovator | 通过: True
+2026-06-16 16:47:04 - Database - DEBUG - 查询辩论记录成功 | 因子ID: 4 | 共 1 条
+2026-06-16 16:47:04 - Database - INFO - 保存回测结果成功 | 收益: 0.1520 | 夏普: 1.8200
+2026-06-16 16:47:04 - Database - DEBUG - 获取最新回测结果成功
+2026-06-16 16:47:04 - DataFetcher - INFO - Tushare 初始化成功
+2026-06-16 16:47:05 - DataFetcher - DEBUG - 缓存已保存: data/market_cache\000001_SZ_20250101_20260616.parquet
+2026-06-16 16:47:05 - DataFetcher - INFO - 成功获取 000001.SZ 日线数据，共 350 条
+2026-06-16 16:54:33 - Database - INFO - 所有数据表创建/检查完成
+2026-06-16 16:54:33 - Database - INFO - 数据库初始化完成
+2026-06-16 16:54:34 - Database - INFO - 所有数据表创建/检查完成
+2026-06-16 16:54:34 - Database - INFO - 数据库初始化完成
+2026-06-16 16:54:34 - Database - INFO - 新增因子成功 | ID: 6 | 表达式: rank(open)/rank(volume)...
+2026-06-16 16:54:34 - Database - DEBUG - 查询因子成功 | ID: 6
+2026-06-16 16:54:34 - Database - INFO - 添加辩论记录成功 | 因子ID: 6 | 提议者: Innovator | 通过: True
+2026-06-16 16:54:34 - Database - DEBUG - 查询辩论记录成功 | 因子ID: 6 | 共 1 条
+2026-06-16 16:54:34 - Database - INFO - 保存回测结果成功 | 收益: 0.1520 | 夏普: 1.8200
+2026-06-16 16:54:34 - Database - DEBUG - 获取最新回测结果成功
+2026-06-16 16:54:34 - DataFetcher - INFO - Tushare 初始化成功
+2026-06-16 16:54:34 - DataFetcher - INFO - 从缓存加载 000001.SZ 数据，共 350 条
